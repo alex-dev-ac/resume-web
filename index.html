@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alex Calispa | Líder Técnico · Desarrollador Web · IA Engineering</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="shortcut icon" href="assets/image/favicon.png" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+    <div class="bg-waves"></div>
+
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="brand-mark">
+                <img src="assets/image/alex.jpeg" alt="Alex Calispa" class="brand-avatar">
+                <div class="brand-name">Alex Calispa<span>.</span></div>
+                <div class="brand-sub">Líder Técnico · Web · IA</div>
+            </div>
+
+            <nav class="desktop-nav" aria-label="Navegación principal">
+                <a href="#about" class="selected" id="getAbout">
+                    <i class="fa-solid fa-user-tie"></i>
+                    <span class="link">Sobre mí</span>
+                </a>
+                <a href="#resume" id="getResume">
+                    <i class="fa-solid fa-file-lines"></i>
+                    <span class="link">Resumen</span>
+                </a>
+                <a href="#contact" id="getContact">
+                    <i class="fa-solid fa-briefcase"></i>
+                    <span class="link">Portafolio</span>
+                </a>
+            </nav>
+
+            <nav class="mobile-fixed-nav" aria-label="Secciones en móvil">
+                <a href="#about" data-section-link="about" class="active">Perfil</a>
+                <a href="#resume" data-section-link="resume">Experiencia</a>
+                <a href="#stack-tecnologico" data-section-link="stack-tecnologico">Stack</a>
+                <a href="#certificados-cursos" data-section-link="certificados-cursos">Certificados</a>
+                <a href="#contact" data-section-link="contact">Portafolio</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="assets/document/Alex_Calispa_Castro_CV.pdf" download class="cv-mini-btn">
+                    <span>CV <i class="fa-solid fa-download"></i></span>
+                </a>
+                <div class="social-row" id="profile-social">
+                    <a href="https://alex-dev-ac.github.io/resume-web" target="_blank" rel="noopener" title="Portafolio"><i class="fa-solid fa-globe"></i></a>
+                    <a href="#" class="wa-link" data-wa-topic="general" target="_blank" rel="noopener" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </aside>
+
+        <main class="content-area">
+            <div class="quick-nav" aria-label="Atajos de sección">
+                <a href="#about">Perfil</a>
+                <a href="#resume">Experiencia</a>
+                <a href="#stack-tecnologico">Stack</a>
+                <a href="#certificados-cursos">Certificados</a>
+                <a href="#contact">Portafolio</a>
+            </div>
+
+            <section id="about" class="about view">
+                <h1 class="hero-title">
+                    Líder <span class="accent">técnico</span>,<br>
+                    desarrollo <span class="accent">web</span> &amp;<br>
+                    IA <span class="accent">engineering</span>
+                </h1>
+                <p class="hero-role">
+                    Hola, soy Alex Calispa · Líder Técnico · Desarrollador Web · IA Engineering &amp; OpenCode
+                </p>
+                <a href="#" class="cta-outline wa-link" data-wa-topic="proyecto" target="_blank" rel="noopener">
+                    Contáctame <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <div style="margin-top: 36px;">
+                    <h3 class="section-heading"><span>Perfil y <span class="accent-word">Servicios</span></span></h3>
+                    <p>
+                        Profesional en dirección de proyectos tecnológicos y desarrollo web, con maestría en Dirección
+                        de Proyectos Tecnológicos y estudios en curso de Ingeniería en Software en UNIANDES. Experiencia
+                        liderando iniciativas de TI, análisis de requerimientos, coordinación de equipos multidisciplinarios,
+                        desarrollo con IA generativa y OpenCode, y entrega de soluciones web de alta calidad.
+                    </p>
+                    <div class="info-strip">
+                        <div><span>UBICACIÓN:</span> Quito, Ecuador</div>
+                        <div><span>EMAIL:</span> alex_1993sp@hotmail.com</div>
+                        <div><span>TEL:</span> <span id="displayPhone">+593 99 826 7136</span></div>
+                        <div><span>IDIOMAS:</span> ES Nativo · EN Básico</div>
+                    </div>
+
+                    <div class="grid-2">
+                        <article class="card-box">
+                            <i class="fa-solid fa-diagram-project" style="color: var(--accent); font-size: 1.2rem;"></i>
+                            <h4>Liderazgo &amp; Proyectos TI</h4>
+                            <p>Análisis de requerimientos, planificación, asignación de recursos, control de calidad y puesta en producción.</p>
+                        </article>
+                        <article class="card-box">
+                            <i class="fa-solid fa-code" style="color: var(--accent); font-size: 1.2rem;"></i>
+                            <h4>Desarrollo Web &amp; Sistemas</h4>
+                            <p>Construcción y mantenimiento de portales web y sistemas con Angular, Node.js, Spring Boot y bases de datos.</p>
+                        </article>
+                        <article class="card-box">
+                            <i class="fa-solid fa-robot" style="color: var(--accent); font-size: 1.2rem;"></i>
+                            <h4>IA Generativa &amp; OpenCode</h4>
+                            <p>Desarrollo asistido por IA con OpenCode, ingeniería de prompts, agentes y automatización de flujos de trabajo.</p>
+                        </article>
+                        <article class="card-box">
+                            <i class="fa-solid fa-mobile-screen-button" style="color: var(--accent); font-size: 1.2rem;"></i>
+                            <h4>Maquetación y UX/UI</h4>
+                            <p>Interfaces responsivas, usabilidad, accesibilidad web y adaptabilidad en múltiples dispositivos.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section id="resume" class="resume">
+                <h3 class="section-heading"><span>Experiencia y <span class="accent-word">Formación</span></span></h3>
+                <div class="grid-2">
+                    <div>
+                        <h4 class="mono" style="color: var(--accent); margin-bottom: 10px;">// EXPERIENCIA PROFESIONAL</h4>
+
+                        <article class="card-box reveal-item" style="margin-bottom: 12px;">
+                            <span class="badge-date active">SEP 2025 - ACTUALIDAD</span>
+                            <h5>Analista de Desarrollo y Proyectos de TI (Líder de Proyectos)</h5>
+                            <h6>Ministerio de Educación, Deporte y Cultura</h6>
+                            <ul class="exp-bullets">
+                                <li>Liderazgo y coordinación de proyectos de TI desde el levantamiento de requerimientos hasta la entrega.</li>
+                                <li>Gestión de recursos, cronogramas, seguimiento técnico y articulación con áreas usuarias y equipos de desarrollo.</li>
+                                <li>Administración, evolución de portales web y optimización de experiencia de usuario (UX/UI) y calidad.</li>
+                            </ul>
+                        </article>
+
+                        <article class="card-box reveal-item" style="margin-bottom: 12px;">
+                            <span class="badge-date">NOV 2022 - SEP 2025</span>
+                            <h5>Analista de Desarrollo Web Master</h5>
+                            <h6>SENESCYT</h6>
+                            <ul class="exp-bullets">
+                                <li>Desarrollo, mantenimiento evolutivo y soporte continuo de portales y soluciones web institucionales.</li>
+                                <li>Implementación de mejoras de interfaz, accesibilidad web y usabilidad en múltiples dispositivos.</li>
+                                <li>Resolución de incidencias técnicas y aseguramiento de disponibilidad de servicios digitales.</li>
+                            </ul>
+                        </article>
+
+                        <article class="card-box reveal-item" style="margin-bottom: 12px;">
+                            <span class="badge-date">OCT 2022</span>
+                            <h5>Especialista de Desarrollo</h5>
+                            <h6>Empresa Turística de Pichincha Mitad del Mundo "EP"</h6>
+                            <ul class="exp-bullets">
+                                <li>Desarrollo web y mantenimiento de componentes de software para plataformas institucionales.</li>
+                                <li>Coordinación técnica con equipos externos para pruebas, ajustes y puesta en producción.</li>
+                            </ul>
+                        </article>
+
+                        <article class="card-box reveal-item" style="margin-bottom: 12px;">
+                            <span class="badge-date">JUL 2022 - SEP 2022</span>
+                            <h5>Desarrollador Web</h5>
+                            <h6>Opinno ES S.A.</h6>
+                            <ul class="exp-bullets">
+                                <li>Desarrollo y mantenimiento de vistas e interfaces web orientadas a usabilidad y rendimiento.</li>
+                                <li>Colaboración en iniciativas y proyectos tecnológicos bajo estándares de entrega continua.</li>
+                            </ul>
+                        </article>
+
+                        <article class="card-box reveal-item" style="margin-bottom: 12px;">
+                            <span class="badge-date">JUN 2021 - ENE 2022</span>
+                            <h5>Desarrollador Semi Senior</h5>
+                            <h6>NIU Smart Locking S.A.S.</h6>
+                            <ul class="exp-bullets">
+                                <li>Desarrollo de aplicaciones web utilizando Angular y bases de Spring Boot y SQL.</li>
+                                <li>Trabajo con Docker (base), control de versiones en Git/GitHub y flujos ágiles Scrum/Kanban.</li>
+                            </ul>
+                        </article>
+
+                        <article class="card-box reveal-item">
+                            <span class="badge-date active">PRÁCTICA CONTINUA · IA GENERATIVA</span>
+                            <h5>Desarrollo con IA Generativa y OpenCode</h5>
+                            <h6>Flujos Asistidos, Prompts, Agentes y Automatización</h6>
+                            <ul class="exp-bullets">
+                                <li>Desarrollo asistido con OpenCode e IA generativa para acelerar análisis, arquitectura, código y documentación.</li>
+                                <li>Diseño de prompts estructurados y flujos de agentes para automatizar tareas técnicas y operativas.</li>
+                                <li>Integración práctica de asistentes y herramientas de IA en entornos locales de desarrollo.</li>
+                            </ul>
+                        </article>
+                    </div>
+
+                    <div>
+                        <h4 class="mono" style="color: var(--accent); margin-bottom: 10px;">// FORMACIÓN ACADÉMICA</h4>
+                        <article class="card-box reveal-item" style="margin-bottom: 12px;">
+                            <span class="badge-date active">EN CURSO (~1 AÑO RESTANTE)</span>
+                            <h5>Ingeniería en Software</h5>
+                            <h6>UNIANDES</h6>
+                            <ul class="exp-bullets">
+                                <li>Formación en arquitectura de software, ingeniería de requerimientos, calidad y ciclo de vida de sistemas.</li>
+                            </ul>
+                        </article>
+                        <article class="card-box reveal-item" style="margin-bottom: 12px;">
+                            <span class="badge-date">OCT 2024 - OCT 2025</span>
+                            <h5>Maestría en Dirección de Proyectos Tecnológicos</h5>
+                            <h6>TECH Global University, España</h6>
+                            <ul class="exp-bullets">
+                                <li>Especialización en planificación estratégica, gestión de alcance, riesgos, recursos y dirección de proyectos TI.</li>
+                            </ul>
+                        </article>
+                        <article class="card-box reveal-item">
+                            <span class="badge-date">NOV 2017 - ABR 2020</span>
+                            <h5>Tecnólogo en Desarrollo de Software</h5>
+                            <h6>Instituto Superior Yavirac, Quito</h6>
+                            <ul class="exp-bullets">
+                                <li>Base técnica en programación web, bases de datos, diseño de interfaces y desarrollo de aplicaciones.</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- TECNOLOGÍAS QUE MANEJO -->
+                <div style="margin-top: 32px;" id="stack-tecnologico">
+                    <h3 class="section-heading"><span>Tecnologías y <span class="accent-word">Stack</span></span></h3>
+                    <div class="tech-grid" id="techGrid"></div>
+                </div>
+
+                <!-- CERTIFICADOS DE CURSOS -->
+                <div style="margin-top: 32px;" id="certificados-cursos">
+                    <h3 class="section-heading">
+                        <span>Certificados y <span class="accent-word">Formación Continua</span></span>
+                        <span class="cert-counter" id="certCount">21 certificados · 214.2h acumuladas</span>
+                    </h3>
+
+                    <div class="cert-filters" role="tablist" aria-label="Filtrar certificados por categoría">
+                        <button type="button" class="active" data-filter="all">Todos</button>
+                        <button type="button" data-filter="ia">IA &amp; Datos</button>
+                        <button type="button" data-filter="proyectos">Proyectos</button>
+                        <button type="button" data-filter="desarrollo">Desarrollo &amp; DevOps</button>
+                        <button type="button" data-filter="publico">Sector Público &amp; Seguridad</button>
+                    </div>
+
+                    <div class="certs-grid" id="certsGrid"></div>
+                </div>
+
+                <!-- CERTIFICADOS LABORALES -->
+                <div style="margin-top: 28px;">
+                    <h3 class="section-heading"><span>Certificados <span class="accent-word">Laborales</span></span></h3>
+                    <div class="certs-grid" id="laborCertsGrid"></div>
+                </div>
+            </section>
+
+            <section id="contact" class="contact">
+                <h3 class="section-heading"><span>Mi <span class="accent-word">Portafolio</span></span></h3>
+                <div class="tabs-wrapper">
+                    <ul class="tabs">
+                        <li data-tab="tab1" class="active">Webs</li>
+                        <li data-tab="tab2">Sistemas Web</li>
+                        <li data-tab="tab3">Apps</li>
+                    </ul>
+
+                    <div class="tab-content-wrapper">
+                        <div id="tab1" class="tab-content">
+                            <div class="portfolio-grid" id="portfolioWebsGrid"></div>
+                        </div>
+
+                        <div id="tab2" class="tab-content">
+                            <div class="portfolio-grid" id="portfolioSystemsGrid"></div>
+                        </div>
+
+                        <div id="tab3" class="tab-content">
+                            <div class="portfolio-grid" id="portfolioAppsGrid"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-strip">
+                    <div><span>LOC:</span> Quito, Ecuador</div>
+                    <div><span>EMAIL:</span> alex_1993sp@hotmail.com</div>
+                    <div><span>TEL:</span> <span class="wa-phone-text">+593 99 826 7136</span></div>
+                    <div><span>MODE:</span> Desarrollo / Proyectos / Freelance</div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="scripts/fuctions.js"></script>
+</body>
+
+</html>
